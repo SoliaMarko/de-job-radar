@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SYNTHETIC SAMPLE: illustrates the structure of a DOU.ua vacancy RSS feed.
+  Companies, vacancies and links are fictional. Real collected data is stored
+  in data/raw/ and is not committed to the repository.
+-->
+<rss version="2.0">
+  <channel>
+    <title>Вакансії Data Engineer (sample)</title>
+    <link>https://jobs.dou.ua/vacancies/?category=Data%20Engineer</link>
+    <description>Synthetic sample feed for documentation purposes</description>
+    <language>uk</language>
+
+    <item>
+      <title>Junior Data Engineer в Example Analytics, Львів, віддалено, $1000–1500</title>
+      <link>https://example.com/vacancies/1001/</link>
+      <description><![CDATA[
+        <p>We are looking for a Junior Data Engineer to join our analytics platform team.</p>
+        <p><strong>Requirements:</strong></p>
+        <ul>
+          <li>Strong SQL (joins, window functions, CTEs)</li>
+          <li>Python for data processing (Pandas)</li>
+          <li>Basic understanding of ETL/ELT concepts</li>
+          <li>Familiarity with Docker and Git</li>
+        </ul>
+        <p><strong>Nice to have:</strong> Airflow, dbt, any cloud (AWS/GCP)</p>
+      ]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:15:00 +0200</pubDate>
+      <guid>https://example.com/vacancies/1001/</guid>
+    </item>
+
+    <item>
+      <title>Middle Data Engineer в Sample Retail Tech, Київ, віддалено</title>
+      <link>https://example.com/vacancies/1002/</link>
+      <description><![CDATA[
+        <p>Build and maintain batch pipelines for e-commerce data.</p>
+        <p><strong>Requirements:</strong></p>
+        <ul>
+          <li>2+ years of experience in data engineering</li>
+          <li>Python, SQL, Apache Airflow</li>
+          <li>Apache Spark or Databricks</li>
+          <li>Data warehouse experience (BigQuery, Snowflake or Redshift)</li>
+        </ul>
+      ]]></description>
+      <pubDate>Tue, 01 Dec 2026 09:40:00 +0200</pubDate>
+      <guid>https://example.com/vacancies/1002/</guid>
+    </item>
+
+    <item>
+      <title>Data Engineer (dbt) в Demo Fintech, Львів, Варшава (Польща), $2500–3500</title>
+      <link>https://example.com/vacancies/1003/</link>
+      <description><![CDATA[
+        <p>Join our analytics engineering team working on a modern data stack.</p>
+        <p><strong>Requirements:</strong></p>
+        <ul>
+          <li>Advanced SQL and data modeling (star schema)</li>
+          <li>dbt, data quality tests</li>
+          <li>Snowflake, AWS (S3, Lambda)</li>
+          <li>Upper-Intermediate English</li>
+        </ul>
+      ]]></description>
+      <pubDate>Tue, 01 Dec 2026 14:05:00 +0200</pubDate>
+      <guid>https://example.com/vacancies/1003/</guid>
+    </item>
+  </channel>
+</rss>
