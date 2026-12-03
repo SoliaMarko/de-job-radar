@@ -11,14 +11,12 @@
         <string>/Users/solilamark/dev/de-job-radar/collect.py</string>
     </array>
 
-    <!-- Every day at 10:00. If the Mac is asleep, it runs after wake-up -->
-    <key>StartCalendarInterval</key>
-    <dict>
-        <key>Hour</key>
-        <integer>10</integer>
-        <key>Minute</key>
-        <integer>0</integer>
-    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <!-- Run every hour; the script skips categories already collected today -->
+    <key>StartInterval</key>
+    <integer>3600</integer>
 
     <key>StandardOutPath</key>
     <string>/Users/solilamark/dev/de-job-radar/logs/launchd.out.log</string>
